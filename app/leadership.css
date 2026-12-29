@@ -7,7 +7,7 @@
 .sa-person--open { border-style: dashed; }
 .sa-person--open .sa-person__photo { place-items: end center; background: #e5ecea; color: #a6bdb8; }
 .sa-person--open svg { display: block; width: 100%; height: 100%; fill: currentColor; }
-.sa-person--open .sa-person__name { color: #465c68; font-weight: 400; }
+.sa-person--open .sa-person__name { color: #013d5a; font-weight: 400; }
 .section--dark .sa-person--open { border-color: rgb(255 255 255 / 28%); }
 .section--dark .sa-person--open .sa-person__photo { background: #002a42; color: #2d5873; }
 .section--dark .sa-person--open .sa-person__name { color: #c4ded8; }
@@ -15,16 +15,16 @@
 
 /* Archive: a year to pick, a search, and a framed table */
 .ld-archive__head { display: grid; gap: .5rem 3rem; align-items: end; }
-.ld-archive__head p { max-width: 34rem; margin: 0; color: #465c68; font-size: 1.125rem; line-height: 1.5; }
+.ld-archive__head p { max-width: 34rem; margin: 0; color: #013d5a; font-size: 1.125rem; line-height: 1.5; }
 .ld-tools { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem 2rem; margin-top: var(--space-5); }
 .ld-field { flex: 1 1 100%; }
-.ld-field label, .ld-table thead th { color: #465c68; font: 600 1rem/1.3 var(--font-family-secondary); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }
+.ld-field label, .ld-table thead th { color: #013d5a; font: 600 1rem/1.3 var(--font-family-secondary); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }
 .ld-field label { display: block; margin-bottom: .5rem; }
-.ld-field :is(select, input) { width: 100%; height: 3.25rem; padding: 0 1rem; border: 1px solid #9cb5b0; border-radius: 0; background-color: #fefbf5; color: #22303a; font: 400 1rem/1.5 var(--font-family-primary); }
+.ld-field :is(select, input) { width: 100%; height: 3.25rem; padding: 0 1rem; border: 1px solid #9cb5b0; border-radius: 0; background-color: #fefbf5; color: #013d5a; font: 400 1rem/1.5 var(--font-family-primary); }
 .ld-field :is(select, input):focus-visible { outline: 2px solid var(--color-primary-usfgreen); outline-offset: 2px; }
 .ld-field select { appearance: none; padding-right: 2.75rem; background: #fefbf5 url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23012c42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>') right .9rem center / 1.15rem no-repeat; }
 .ld-field--search span { position: relative; display: block; }
-.ld-field--search svg { position: absolute; top: 50%; left: 1rem; width: 1.25rem; height: 1.25rem; translate: 0 -50%; fill: none; stroke: #465c68; stroke-width: 1.8; stroke-linecap: round; pointer-events: none; }
+.ld-field--search svg { position: absolute; top: 50%; left: 1rem; width: 1.25rem; height: 1.25rem; translate: 0 -50%; fill: none; stroke: #013d5a; stroke-width: 1.8; stroke-linecap: round; pointer-events: none; }
 .ld-field--search input { padding-left: 2.9rem; }
 .ld-table { width: 100%; margin-top: 2rem; border: 1px solid #ede1ce; border-collapse: collapse; text-align: left; }
 .ld-table :is(th, td) { padding: 1.35rem 1.5rem; vertical-align: baseline; }
@@ -34,10 +34,10 @@
 .ld-table a, .ld-table a:visited { color: var(--color-primary-usfgreen); font-weight: 600; text-decoration: underline 1px; text-underline-offset: .25rem; }
 .ld-table a:hover { text-decoration-thickness: 2px; }
 .ld-table :is(thead th, tbody td):nth-child(4) { text-align: right; white-space: nowrap; }
-.ld-table tbody td:nth-child(4) { color: #465c68; }
-.ld-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; margin-top: 1rem; color: #465c68; font-size: .875rem; }
+.ld-table tbody td:nth-child(4) { color: #013d5a; }
+.ld-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; margin-top: 1rem; color: #013d5a; font-size: .875rem; }
 .ld-foot p, .ld-note { margin: 0; }
-.ld-note { max-width: 60rem; margin-top: .35rem; color: #465c68; font-size: .875rem; }
+.ld-note { max-width: 60rem; margin-top: .35rem; color: #013d5a; font-size: .875rem; }
 @media (hover: hover) { .ld-table tbody tr:hover { background: #fefbf5; } }
 @media (min-width: 640px) { .ld-field { flex: 0 1 18rem; } .ld-field--search { flex-basis: 24rem; } }
 @media (min-width: 900px) { .ld-archive__head { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .ld-archive__head p { justify-self: end; } }

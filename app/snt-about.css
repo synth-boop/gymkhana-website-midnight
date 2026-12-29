@@ -28,7 +28,7 @@
 .sa-mission p { max-width: 62rem; color: var(--color-primary-usfgreen); font: 400 clamp(1.35rem, 2.2vw, 1.75rem)/1.42 "Newsreader", Georgia, serif; text-wrap: pretty; }
 
 /* People */
-.sa-people { --card: #fff; --card-line: #d8e2e0; --card-name: var(--color-secondary-evergreen); --card-post: #27485c; --card-text: #22303a; --card-mark: var(--color-accent-teal); --photo: 6.5rem;
+.sa-people { --card: #fff; --card-line: #d8e2e0; --card-name: var(--color-secondary-evergreen); --card-post: #27485c; --card-text: #013d5a; --card-mark: var(--color-accent-teal); --photo: 6.5rem;
   display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
 .section--dark .sa-people { --card: #002035; --card-line: rgb(255 255 255 / 10%); --card-name: #fff; --card-post: #a8c1bb; --card-text: #c4ded8; --card-mark: var(--color-accent-apple); }
 .sa-people > li { display: flex; min-width: 0; }
@@ -65,13 +65,13 @@
 .sa-group__logo { width: 4rem; height: 4rem; border: 1px solid #d8e2e0; border-radius: var(--sa-radius); }
 .sa-group__title { min-width: 0; }
 .sa-group__name { margin: 0; color: var(--color-primary-usfgreen); font: 600 clamp(1.3rem, 1.9vw, 1.6rem)/1.15 var(--font-family-secondary); text-transform: uppercase; }
-.sa-group__names { display: block; margin-top: .2rem; color: #465c68; font-size: .875rem; }
+.sa-group__names { display: block; margin-top: .2rem; color: #013d5a; font-size: .875rem; }
 .sa-group[open] .sa-group__names { display: none; }
-.sa-group__since { color: #465c68; font-size: .875rem; white-space: nowrap; }
+.sa-group__since { color: #013d5a; font-size: .875rem; white-space: nowrap; }
 .sa-group__panel { display: grid; gap: 2rem 2.5rem; padding: .75rem .75rem 2.5rem; }
 .sa-group__about img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--sa-radius); }
 .sa-group__about p { margin: 1.25rem 0 0; line-height: 1.65; }
-.sa-group__about .sa-group__note { margin-top: .5rem; color: #465c68; font-size: .875rem; }
+.sa-group__about .sa-group__note { margin-top: .5rem; color: #013d5a; font-size: .875rem; }
 .sa-group__about .link-list { margin: 1rem 0 0 -.6rem; padding: 0; }
 .sa-group__heading { margin: 0 0 1rem; color: var(--color-primary-usfgreen); font: 600 calc(1.25rem + 3px)/1.2 var(--font-family-secondary); text-transform: uppercase; }
 .sa-group .sa-people { --photo: 6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
@@ -92,7 +92,7 @@
 .sa-places b { display: block; color: var(--color-primary-usfgreen); font: 700 clamp(2.375rem, 4vw, 3rem)/1 var(--font-family-secondary); }
 .sa-places [data-first] { background: var(--color-secondary-sand); }
 .sa-places span { display: block; margin-top: .4rem; font-weight: 600; }
-.sa-places small { color: #465c68; font-size: .875rem; }
+.sa-places small { color: #013d5a; font-size: .875rem; }
 .sa-wins { display: grid; gap: 1.5rem 3rem; margin: 0; }
 .sa-wins div { padding-left: 1rem; border-left: 2px solid var(--color-primary-gold-400); }
 .sa-wins dt { color: var(--color-primary-usfgreen); font-size: 1.25rem; font-weight: 600; }

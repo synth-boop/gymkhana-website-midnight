@@ -1,0 +1,101 @@
+/* The look of President_Office_midnight_marigold.html, whose colour names are kept: --m main, --c page, --b cards and panels, --g accents, --h side bars.
+   It comes last and only changes colours, borders and underlines. The first part is that file's own rules; the second carries the
+   same look to what the President's Office page does not have. */
+:root { --m: #013d5a; --c: #fcf3e3; --b: #bdd3ce; --g: #f4a258; --h: #708c69; --mark: var(--g); }
+
+@media screen {
+/* 1. From the file */
+body, .campus-page, .campus-main, .campus-body, .bodies-source { background-color: var(--c); color: var(--m); }
+.campus-page { --c-bg: var(--c); --c-surface: var(--b); --c-soft: var(--b); --c-text: var(--m); --c-muted: var(--m); --c-accent: var(--m); --c-accent-ink: var(--c); --c-line: #d8d4b4; }
+.campus-hero { --banner-foot: var(--c); }
+:is(.person-card, .info-president, .svc-contents, .president-committees, .president-initiatives, .avatar) { background-color: var(--b) !important; border-color: var(--m) !important; color: var(--m) !important; }
+.svc-contents a { background: #f9f9f1; }
+.campus-hero, .campus-hero-copy, .gymkhana-footer, .footer--crow, .mobile-drawer__content, .header__nav-menu, .header--overlay { background-color: var(--m) !important; color: var(--c) !important; }
+:is(.campus-hero, .gymkhana-footer, .mobile-drawer__content, .header__nav-menu, .header--overlay) :is(h1, h2, h3, h4, p, li, a, span, button) { color: var(--c) !important; }
+.campus-button, .campus-body .campus-button, .header__nav-search-submit { background-color: var(--g) !important; border-color: var(--g) !important; color: var(--m) !important; }
+.campus-button * { color: var(--m) !important; }
+.campus-button:hover { background-color: var(--b) !important; color: var(--m) !important; }
+.campus-button:hover * { color: var(--m) !important; }
+.gymkhana-footer { border-top: 6px solid var(--mark) !important; }
+:focus-visible { outline: 3px solid var(--mark) !important; }
+.campus-section-title { border-color: var(--mark); }
+.person-card { border-top: 4px solid var(--g) !important; }
+.info-president, .svc-contents { border-left: 6px solid var(--h) !important; }
+.header__inner { border-bottom: 3px solid var(--g) !important; }
+.campus-section-title { text-decoration: underline 4px var(--g); text-underline-offset: 8px; }
+
+/* 2. The same look elsewhere */
+/* Menu: the file leaves white behind its cream words, so the bar and its open menus are solid here */
+.header--overlay :is(.header__nav, .header--overlay-inner) { background-color: transparent !important; }
+.js .original .header--overlay .header__nav-menu .header__nav-heading span, .js .original .header--overlay .header__nav-menu ul::before { background-color: var(--m) !important; }
+.js .original .header--overlay .header__nav-menu li:first-child { border-top-color: transparent; }
+.js .original .header--overlay .header__nav-menu li + li { border-top-color: color-mix(in srgb, var(--c) 40%, var(--m)); }
+.js .original .header--overlay .header__nav-menu li a::before { background-color: var(--mark); }
+.js .original .header--overlay .header__nav-heading::before { background-image: repeating-linear-gradient(-45deg, var(--mark), var(--mark) 1px, transparent 2px, transparent 5px); }
+.js .original .header--overlay .header__nav-link.js-collapsible-button-expanded::after { background: var(--b); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.header--overlay :is(.dropdown-icon, .menu-icon, svg) { color: inherit; }
+.header--overlay .header__nav-search-submit, .header--overlay .header__nav-search-submit * { color: var(--m) !important; }
+
+/* Buttons on dark areas */
+:is(.campus-hero, .campus-cta-band, .campus-support, .cth-fest, .cal-hero) .campus-button:not(.campus-button-ghost, :hover) { background-color: var(--mark) !important; border-color: var(--mark) !important; color: var(--m) !important; }
+:is(.campus-hero, .campus-cta-band, .campus-support, .cth-fest, .cal-hero) .campus-button:not(.campus-button-ghost) * { color: var(--m) !important; }
+.campus-hero .campus-button:not(.campus-button-ghost), .campus-hero .campus-button-ghost:hover { color: var(--m) !important; }
+.campus-hero .campus-button-ghost:not(:hover) { background-color: transparent !important; border-color: var(--c) !important; color: var(--c) !important; }
+
+/* Cards */
+:is(.bodies-card, .bodies-cells a, .info-people li, .info-contacts li, .info-chips li, .campus-card, .campus-event, .campus-feature, .campus-spotlight, .campus-tip-grid li, .campus-steps li, .campus-checklist details, .campus-more-grid a, .campus-empty, .cosha-hall) { border-color: var(--m); }
+.svc-note { background: var(--b); }
+.info-president .bodies-source { background: none; }
+.campus-index { color: color-mix(in srgb, var(--m) 35%, var(--b)); }
+.campus-main .campus-tabs a:not([aria-current="page"]):hover { background: var(--c); }
+.campus-main :is(.campus-toolbar, .campus-search) :is(input, select) { color: var(--m); }
+
+/* Calendar */
+.cal, .cal-panel, .cal-day { background: var(--c); }
+.cal-drop-panel { background: var(--c); }
+.cal .cal-day[data-today] { background: var(--b); }
+.cal { --cal-tint: color-mix(in srgb, var(--b) 45%, var(--c)); }
+.cal-day[data-outside] { background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--b) 30%, var(--c)) 0 6px, var(--c) 6px 12px); }
+.cal-day[data-outside] button { background: color-mix(in srgb, var(--b) 30%, var(--c)); color: color-mix(in srgb, var(--m) 78%, var(--c)); }
+.cal-today:disabled, .cal-views button { color: color-mix(in srgb, var(--m) 78%, var(--c)); }
+
+/* Pages built from the home page's sections */
+.original { --color-text-dark: var(--m); --color-neutral-slate: var(--m); }
+.original .page { background-color: var(--c); }
+.original .section--white:not(.life-iitk) { background-color: var(--c); color: var(--m); }
+.original .section--sand { --color-secondary-sand: var(--b); }
+.sa-jump { background: var(--b); }
+.original .sa-people, .original .section--dark .sa-people { --card: var(--b); --card-line: var(--m); --card-name: var(--m); --card-post: var(--m); --card-text: var(--m); --card-mark: var(--m); }
+.original .sa-person__photo--none { background: var(--c); color: var(--m); }
+.original .sa-person--open .sa-person__photo { background: color-mix(in srgb, var(--m) 14%, var(--b)); color: color-mix(in srgb, var(--m) 55%, var(--b)); }
+.original .sa-person--open { border-color: var(--m); }
+.original .sa-person--open .sa-person__name { color: var(--m); }
+.original .initiatives__card, .original .initiatives__card:hover { border-color: var(--m); background: var(--b); }
+.original.original .initiatives__card :is(.initiatives__owner, .initiatives__title, p, a, a:visited), .original .initiatives__card:hover :is(.initiatives__owner, .initiatives__title) { color: var(--m); }
+.original.original .initiatives__card a { text-decoration-color: var(--m); }
+.original.original .initiatives__card a:hover { color: #000; }
+.original .initiatives__card .chevrons-list a::before { background-color: var(--m); }
+.hf-table, .hf .hf-places { background: var(--c); }
+.section--white .hf-tabs button:not([aria-selected="true"]) { background: var(--c); }
+.hf .hf-places { --color-secondary-sand: var(--b); }
+.sa-kind__title span { color: var(--m); }
+
+/* Senate and About */
+.senate-bands { --ivory: var(--c); --sage: var(--c); --ink: var(--m); --muted: var(--m); --forest: var(--m); --line: color-mix(in srgb, var(--m) 30%, transparent); }
+#senators, #documents { --sage: var(--c); --ink: var(--m); --muted: var(--m); --forest: var(--m); --line: color-mix(in srgb, var(--m) 30%, transparent); --senator-tint: var(--c); }
+.senate-band.senate-about, #structure, #committees, .senate-jump { background-color: var(--c); }
+:is(.senate-card, .senate-profile, .senate-group, .senate-nominees a, .senate-docs a, .senate-featured, .ab-card, .ab-entity-group) { border: 1px solid var(--m); background: var(--b); color: var(--m); }
+.senate-docs a:hover { background: var(--b); border-color: var(--m); }
+.senate-bands .avatar[data-placeholder] { background: var(--b) !important; color: var(--m) !important; }
+:is(.senate-profile, #senators, .senate-group, .senate-nominees, .senate-docs, #documents) :is(h3, p, b, b span, small, .senate-appendix-code) { color: var(--m); }
+:is(.senator-filters, .senator-menu, .senate-group button, .senator-count, #documents small, .senate-chips button:not([aria-pressed="true"]), .senator-trigger) { background: var(--c); color: var(--m); }
+.senate-group header::after { background: color-mix(in srgb, var(--m) 30%, transparent); }
+#preamble { --forest: var(--m); background: var(--c); }
+#structure { --structure-ink: var(--m); }
+.ab-general span { color: var(--m); }
+.ab-preamble strong { color: var(--m) !important; }
+
+/* Marigold on card tops, headings and the bars beside panels */
+:is(.info-people li, .info-contacts li, .bodies-cells a, .campus-more-grid a, .original .sa-person, .original .initiatives__card, .senate-card, .senate-profile, .senate-group, .senate-nominees a, .senate-docs a) { border-top: 4px solid var(--g); }
+.original .section__heading, .original .president__heading, .senate-band > :is(h1, h2), #structure-title { text-decoration: underline 4px var(--g); text-underline-offset: 8px; }
+}

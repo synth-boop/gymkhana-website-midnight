@@ -103,7 +103,7 @@
 /* Navbar logo: the Gymkhana, or the council on its own pages */
 
 /* Avatars: photo or placeholder */
-.avatar { position: relative; display: block; flex: none; overflow: hidden; background: var(--c-soft, #fcf3e3); color: #465c68; }
+.avatar { position: relative; display: block; flex: none; overflow: hidden; background: var(--c-soft, #fcf3e3); color: #013d5a; }
 .avatar[data-shape="square"] { inline-size: 100%; aspect-ratio: 1; }
 .avatar[data-shape="portrait"] { inline-size: 100%; max-inline-size: 16rem; aspect-ratio: 6 / 7; border-radius: .25rem; }
 .avatar[data-shape="round"] { inline-size: 4rem; block-size: 4rem; border-radius: 50%; }
@@ -157,7 +157,7 @@ nav.campus-tabs { position: relative; }
 .gslide[data-place="-1"] .gslide-frame { transform: translate(calc(-50% - 25%), -50%) scale(.8); filter: brightness(.7); }
 .gslide[data-place="hidden"] { z-index: 1; }
 .gslide[data-place="hidden"] .gslide-frame { transform: translate(-50%, -50%) scale(.7); opacity: 0; pointer-events: none; }
-.gslider-arrow { position: absolute; top: 50%; z-index: 4; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; border: 0; border-radius: 50%; background: #fff; color: #22303a; box-shadow: 0 .4rem 1rem #011d2c40; cursor: pointer; transition: transform 230ms cubic-bezier(.22, 1, .36, 1), background-color 230ms; }
+.gslider-arrow { position: absolute; top: 50%; z-index: 4; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; border: 0; border-radius: 50%; background: #fff; color: #013d5a; box-shadow: 0 .4rem 1rem #011d2c40; cursor: pointer; transition: transform 230ms cubic-bezier(.22, 1, .36, 1), background-color 230ms; }
 .gslider-arrow[data-dir="prev"] { left: clamp(.5rem, 1.5%, 1.5rem); }
 .gslider-arrow[data-dir="next"] { right: clamp(.5rem, 1.5%, 1.5rem); }
 .gslider-arrow:hover { transform: scale(1.08); background: #fff; }

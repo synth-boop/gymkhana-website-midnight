@@ -23,6 +23,7 @@ import "./leadership.css";
 import "./hall-of-fame.css";
 import "./search.css";
 import "./type.css";
+import "./look.css";
 
 export const metadata: Metadata = {
   title: { default: "Students’ Gymkhana · IIT Kanpur", template: "%s · Students’ Gymkhana" },
