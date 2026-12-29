@@ -1,18 +1,18 @@
 /* Photo slider ("Life at IITK", gallery): prints on a table, a label tab, a progress bar that also runs the autoplay. */
-.gslider { --sl-back: #006747; --sl-on: #fff; --sl-hover: #303434; --sl-hover-on: #fff; position: relative; }
+.gslider { --sl-back: #013d5a; --sl-on: #fff; --sl-hover: #22303a; --sl-hover-on: #fff; position: relative; }
 .gslider-stage { isolation: isolate; block-size: calc(min(56rem, 78vw) * .625 + 3.5rem); }
-.gslide-frame { border-width: .45rem; border-radius: .5rem; box-shadow: 0 1rem 2.25rem #002f2240; transition: transform 700ms cubic-bezier(.22, 1, .36, 1), opacity 500ms, filter 500ms, box-shadow 500ms; }
-.gslide[data-place="0"] .gslide-frame { box-shadow: 1rem 1rem 0 var(--sl-back), 0 1.4rem 2.4rem #002f2240; }
+.gslide-frame { border-width: .45rem; border-radius: .5rem; box-shadow: 0 1rem 2.25rem #011d2c40; transition: transform 700ms cubic-bezier(.22, 1, .36, 1), opacity 500ms, filter 500ms, box-shadow 500ms; }
+.gslide[data-place="0"] .gslide-frame { box-shadow: 1rem 1rem 0 var(--sl-back), 0 1.4rem 2.4rem #011d2c40; }
 .gslide[data-place="1"] .gslide-frame { transform: translate(calc(-50% + 29%), -50%) scale(.8) rotate(4deg); filter: brightness(.88) saturate(.9); }
 .gslide[data-place="-1"] .gslide-frame { transform: translate(calc(-50% - 29%), -50%) scale(.8) rotate(-4deg); filter: brightness(.88) saturate(.9); }
 .gslide[data-place="1"] .gslide-frame:hover, .gslide[data-place="-1"] .gslide-frame:hover { filter: none; }
 
 /* Label tab at the foot of the front print */
-.gslide-label { position: absolute; inset: auto auto 0 0; z-index: 2; display: grid; gap: .2rem; max-inline-size: 78%; padding: .8rem 1.3rem .85rem 1.1rem; border-top-right-radius: .9rem; background: #fff; color: #303434; text-align: left; animation: gslide-label 600ms 200ms cubic-bezier(.22, 1, .36, 1) both; }
-.gslide-label small { color: #466069; }
+.gslide-label { position: absolute; inset: auto auto 0 0; z-index: 2; display: grid; gap: .2rem; max-inline-size: 78%; padding: .8rem 1.3rem .85rem 1.1rem; border-top-right-radius: .9rem; background: #fff; color: #22303a; text-align: left; animation: gslide-label 600ms 200ms cubic-bezier(.22, 1, .36, 1) both; }
+.gslide-label small { color: #465c68; }
 @keyframes gslide-label { from { transform: translateY(100%); opacity: 0; } }
 
-.gslider-arrow { inline-size: 3.25rem; block-size: 3.25rem; margin-top: -1.625rem; background: var(--sl-back); color: var(--sl-on); box-shadow: 0 .5rem 1.1rem #002f2259; }
+.gslider-arrow { inline-size: 3.25rem; block-size: 3.25rem; margin-top: -1.625rem; background: var(--sl-back); color: var(--sl-on); box-shadow: 0 .5rem 1.1rem #011d2c59; }
 .gslider-arrow:hover { background: var(--sl-hover); color: var(--sl-hover-on); transform: scale(1.08); }
 
 /* Progress: one segment per photograph; the current one fills over the autoplay time */
@@ -33,7 +33,7 @@
   .gslider-stage { block-size: calc(82vw * .625 + 3rem); }
   .gslide[data-place="1"] .gslide-frame { transform: translate(calc(-50% + 17%), -50%) scale(.8) rotate(4deg); }
   .gslide[data-place="-1"] .gslide-frame { transform: translate(calc(-50% - 17%), -50%) scale(.8) rotate(-4deg); }
-  .gslide[data-place="0"] .gslide-frame { box-shadow: .6rem .6rem 0 var(--sl-back), 0 1rem 2rem #002f2240; }
+  .gslide[data-place="0"] .gslide-frame { box-shadow: .6rem .6rem 0 var(--sl-back), 0 1rem 2rem #011d2c40; }
   .gslider-arrow { inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; }
   .gslide-label { padding: .5rem .9rem .55rem .75rem; max-inline-size: 70%; }
   .gslide-label small { display: none; }

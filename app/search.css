@@ -2,7 +2,7 @@
 .search-page { max-width: 56rem; }
 .site-search-form { display: flex; min-height: 56px; border-bottom: 2px solid var(--green); background: var(--mist); }
 .site-search-form input { flex: 1; min-width: 0; padding: 1rem 1.5rem; border: 0; border-radius: 0; background: transparent; color: var(--softblack); }
-.site-search-form input::placeholder { color: #5f6363; opacity: 1; }
+.site-search-form input::placeholder { color: #40484d; opacity: 1; }
 .campus-main .site-search-form button { flex: 0 0 56px; display: grid; place-items: center; background: var(--green); color: #fff; }
 .campus-main .site-search-form svg { width: 1.6rem; height: 1.6rem; }
 .search-count { margin-block: 1.5rem .75rem; color: var(--slate); }
@@ -11,6 +11,6 @@
 .search-results a::after { content: ""; position: absolute; top: 50%; right: .25rem; width: 1.4rem; height: 1.4rem; translate: 0 -50%; background: var(--teal); mask: var(--chevrons) center / contain no-repeat; transition: transform .3s ease; }
 .search-results a:hover::after { transform: translateX(.25rem); }
 .search-results a:hover b { text-decoration: underline; text-underline-offset: .2em; }
-.search-results b { color: var(--evergreen); }
+.search-results b { color: var(--green); }
 .search-results small { color: var(--slate); }
 .search-results span { color: var(--slate); }

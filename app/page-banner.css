@@ -1,7 +1,7 @@
 /* Photo banner on every inner page (components/page-banner.tsx) */
 .campus-hero { --hatch-ink: var(--apple); position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between; gap: clamp(1.5rem, 5vw, 5rem); min-height: clamp(20rem, 52vh, 29rem); overflow: hidden; padding: clamp(3rem, 6vw, 5rem) var(--edge) calc(clamp(3rem, 6vw, 5rem) + 100vw * tan(1deg)); background: var(--green-950); color: #fff; }
 .campus-hero-photo { position: absolute; inset: 0; z-index: -2; }
-.campus-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(0 47 34 / 94%), rgb(0 59 32 / 78%) 45%, rgb(0 47 34 / 30%)), linear-gradient(rgb(0 0 0 / 10%), rgb(0 0 0 / 30%)); }
+.campus-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(1 29 44 / 94%), rgb(1 36 52 / 78%) 45%, rgb(1 29 44 / 30%)), linear-gradient(rgb(0 0 0 / 10%), rgb(0 0 0 / 30%)); }
 /* Slanted foot, in the colour of what follows */
 .campus-hero::after { content: ""; position: absolute; inset: auto 0 -3px; height: calc(100vw * tan(1.5deg) + 5px); background: var(--banner-foot, #fff); clip-path: polygon(0 0, 100% calc(100% - 5px), 100% 100%, 0 100%); }
 .campus-main:has(> .campus-tabs-wrap) { --banner-foot: var(--sand); }
@@ -15,10 +15,10 @@
 .campus-button svg { transition: transform .3s ease; }
 .campus-button:hover svg { transform: translateX(.2rem); }
 .campus-actions .campus-button { margin-top: 0; }
-.campus-hero .campus-button { background: var(--gold); color: var(--evergreen); }
+.campus-hero .campus-button { background: var(--apple); color: var(--green); }
 .campus-hero .campus-button:hover { background: #fff; }
-.campus-hero .campus-button-ghost { border-color: #fff; background: rgb(0 47 34 / 35%); color: #fff; }
-.campus-hero .campus-button-ghost:hover { background: #fff; color: var(--evergreen); }
+.campus-hero .campus-button-ghost { border-color: #fff; background: rgb(1 29 44 / 35%); color: #fff; }
+.campus-hero .campus-button-ghost:hover { background: #fff; color: var(--green); }
 .campus-stats { display: flex; flex-wrap: wrap; gap: 1rem 0; margin: 2rem 0 0; }
 .campus-stats div { position: relative; display: flex; flex-direction: column-reverse; padding-inline: 1.5rem; }
 .campus-stats div:first-child { padding-left: 0; }
@@ -34,7 +34,7 @@
 
 /* Tabs under the banner */
 .campus-main .campus-tabs-wrap { border-top: 0; background: var(--sand); }
-.campus-main .campus-tabs a { color: var(--evergreen); }
+.campus-main .campus-tabs a { color: var(--green); }
 .campus-main .campus-tabs a:not([aria-current="page"]):hover { background: #fff; }
 .campus-main .campus-tabs a[aria-current="page"] { color: #fff; }
 .campus-tabs-pill { border-radius: 4px; }
@@ -42,7 +42,7 @@
 @media (max-width: 700px) {
   .campus-hero { min-height: 19rem; }
   .campus-hero-emblem { display: none; }
-  .campus-hero::before { background: linear-gradient(rgb(0 47 34 / 72%), rgb(0 47 34 / 88%)); }
+  .campus-hero::before { background: linear-gradient(rgb(1 29 44 / 72%), rgb(1 29 44 / 88%)); }
   .campus-stats { gap: .75rem 1.75rem; }
   .campus-stats div { padding-inline: 0; }
   .campus-stats div + div::before { display: none; }

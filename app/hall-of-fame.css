@@ -2,38 +2,38 @@
    places strip and fields are shared with the council and Leadership pages (snt-about.css, leadership.css). */
 .sa.hf .page .hero { min-height: min(calc(100vh - 160px), 28rem); padding-block: 4rem; background-image: linear-gradient(rgb(0 0 0 / 25%), rgb(0 0 0 / 50%) 36%, rgb(0 0 0 / 50%) 65%, rgb(0 0 0 / 35%)), url("../public/content/images/gallery/sports-floodlights.webp"); background-position: center 62%; }
 .hf [hidden] { display: none; }
-.hf-intro { max-width: 46rem; margin: 0 0 1.5rem; color: #466069; font-size: 1.125rem; line-height: 1.6; }
-.hf-source, .hf-count { margin: 1rem 0 0; color: #466069; font-size: .875rem; }
+.hf-intro { max-width: 46rem; margin: 0 0 1.5rem; color: #465c68; font-size: 1.125rem; line-height: 1.6; }
+.hf-source, .hf-count { margin: 1rem 0 0; color: #465c68; font-size: .875rem; }
 .hf-source { max-width: 60rem; margin-top: var(--space-5); }
 .hf .hf-first { margin-top: 0; }
 .section__heading + .hf-intro { margin-top: .75rem; }
 
 /* Tabs */
 .hf-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: var(--space-4) var(--space-5); }
-.hf-tabs button { padding: .7rem 1.25rem; border: 1px solid var(--color-secondary-evergreen); border-radius: 4px; background: #fff; color: var(--color-secondary-evergreen); font: 600 1rem/1.4 var(--font-family-primary); cursor: pointer; transition: background-color .2s, color .2s; }
-.hf-tabs button:hover { background: #e6efea; }
+.hf-tabs button { padding: .7rem 1.25rem; border: 1px solid var(--color-secondary-evergreen); border-radius: 4px; background: #fff; color: var(--color-primary-usfgreen); font: 600 1rem/1.4 var(--font-family-primary); cursor: pointer; transition: background-color .2s, color .2s; }
+.hf-tabs button:hover { background: #e5efed; }
 .hf .hf-tabs button[aria-selected="true"] { background: var(--color-secondary-evergreen); color: #fff; }
 .section--dark .hf-tabs button { border-color: rgb(255 255 255 / 55%); background: transparent; color: #fff; }
 .section--dark .hf-tabs button:hover { background: rgb(255 255 255 / 12%); }
-.hf .section--dark .hf-tabs button[aria-selected="true"] { border-color: var(--color-primary-gold); background: var(--color-primary-gold); color: var(--color-secondary-evergreen); }
+.hf .section--dark .hf-tabs button[aria-selected="true"] { border-color: var(--color-accent-apple); background: var(--color-accent-apple); color: var(--color-primary-usfgreen); }
 
 /* Pickers and buttons */
 .hf-picker { max-width: 24rem; margin-bottom: 1.25rem; }
-.section--dark .hf-picker label { color: #d4e8de; }
+.section--dark .hf-picker label { color: #d1e8e3; }
 .hf .hf-more { width: auto; margin-top: 1.5rem; background: var(--color-secondary-evergreen); color: #fff; cursor: pointer; }
-.hf .hf-more:hover { border-color: var(--color-primary-gold); background: var(--color-primary-gold); color: var(--color-secondary-evergreen); }
+.hf .hf-more:hover { border-color: var(--color-accent-apple); background: var(--color-accent-apple); color: var(--color-primary-usfgreen); }
 .hf-rest { margin-top: 1.5rem; }
 
 /* Tables: a gold head, and the overall row picked out */
-.hf-table { width: 100%; border: 1px solid #d8d3ae; border-collapse: collapse; background: #fff; color: #303434; text-align: left; }
+.hf-table { width: 100%; border: 1px solid #e2d7c3; border-collapse: collapse; background: #fff; color: #22303a; text-align: left; }
 .hf-table :is(th, td) { padding: .95rem 1.25rem; vertical-align: middle; }
-.hf-table thead th { background: var(--color-primary-gold); color: var(--color-secondary-evergreen); font: 700 1.125rem/1.3 var(--font-family-secondary); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }
-.hf-table tbody tr + tr { border-top: 1px solid #e6e3cc; }
-.hf-table tbody tr:nth-child(even) { background: #f9f9f1; }
-.hf-table tbody th { color: var(--color-secondary-evergreen); font-weight: 600; }
-.hf .hf-table .hf-overall { background: #dcebe3; }
+.hf-table thead th { background: var(--color-primary-gold); color: var(--color-primary-usfgreen); font: 700 1.125rem/1.3 var(--font-family-secondary); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }
+.hf-table tbody tr + tr { border-top: 1px solid #f2e7d3; }
+.hf-table tbody tr:nth-child(even) { background: #fefbf5; }
+.hf-table tbody th { color: var(--color-primary-usfgreen); font-weight: 600; }
+.hf .hf-table .hf-overall { background: #daebe7; }
 .hf-table--medals :is(th, td):first-child { width: 11rem; }
-.hf-open { color: #5d6b6f; font-style: italic; font-weight: 400; }
+.hf-open { color: #526268; font-style: italic; font-weight: 400; }
 .hf-medal { display: inline-flex; align-items: center; gap: .6rem; font-weight: 600; }
 .hf-medal::before { content: ""; width: .9rem; height: .9rem; border-radius: 50%; background: var(--medal, var(--color-accent-teal)); box-shadow: inset 0 0 0 1px rgb(0 0 0 / 18%); }
 .hf-medal:is([data-medal="gold"], [data-medal="winner"]) { --medal: #e0b43a; }
@@ -42,14 +42,14 @@
 .hf-pool { display: flex; align-items: center; gap: .75rem; font-weight: 600; }
 .hf-pool img { flex: none; width: 3rem; height: 3rem; border-radius: 50%; background: #000; object-fit: cover; }
 .hf-pool small { display: none; }
-.hf-table--pools td:nth-child(2) .hf-pool { color: var(--color-secondary-evergreen); }
+.hf-table--pools td:nth-child(2) .hf-pool { color: var(--color-primary-usfgreen); }
 
 /* Placeholders */
-.hf-placeholder { display: grid; justify-items: center; gap: .5rem; padding: 2.5rem 1.5rem; border: 2px dashed #a9bdb2; border-radius: var(--sa-radius); background: #f9f9f1; color: #466069; text-align: center; }
+.hf-placeholder { display: grid; justify-items: center; gap: .5rem; padding: 2.5rem 1.5rem; border: 2px dashed #a6bdb8; border-radius: var(--sa-radius); background: #fefbf5; color: #465c68; text-align: center; }
 .hf-placeholder svg { width: 3.25rem; height: 3.25rem; fill: none; stroke: var(--color-primary-gold-400); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.hf-placeholder h4 { margin: 0; color: var(--color-secondary-evergreen); font: 600 calc(1.25rem + 3px)/1.2 var(--font-family-secondary); text-transform: uppercase; }
+.hf-placeholder h4 { margin: 0; color: var(--color-primary-usfgreen); font: 600 calc(1.25rem + 3px)/1.2 var(--font-family-secondary); text-transform: uppercase; }
 .hf-placeholder p { max-width: 26rem; margin: 0; line-height: 1.6; }
-.section--dark .hf-placeholder { border-color: rgb(255 255 255 / 40%); background: #053c27; color: #d4e8de; }
+.section--dark .hf-placeholder { border-color: rgb(255 255 255 / 40%); background: #002035; color: #d1e8e3; }
 .section--dark .hf-placeholder h4 { color: #fff; }
 .hf-pair { display: grid; gap: 1.5rem; margin-top: var(--space-6); }
 
@@ -57,10 +57,10 @@
 .hf-lead { display: grid; gap: 2rem 4rem; align-items: center; }
 .hf-lead p { max-width: 36rem; margin: 1rem 0 0; font-size: 1.125rem; line-height: 1.65; }
 .hf-lead img { display: block; width: 100%; height: auto; border: 2px solid rgb(255 255 255 / 60%); }
-.hf .hf-places { margin: 0 0 var(--space-5); background: #fff; color: #303434; }
-.section--dark .hf-count { color: #d4e8de; }
+.hf .hf-places { margin: 0 0 var(--space-5); background: #fff; color: #22303a; }
+.section--dark .hf-count { color: #d1e8e3; }
 .hf-others { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
-.hf-others li { padding: .9rem 1.1rem; border-left: 3px solid var(--color-primary-gold); background: #053c27; }
+.hf-others li { padding: .9rem 1.1rem; border-left: 3px solid var(--color-primary-gold); background: #002035; }
 .hf-others b { margin-right: .5rem; color: var(--color-primary-gold); }
 
 @media (min-width: 768px) { .hf-lead { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } .hf-pair { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -72,9 +72,9 @@
   .hf-table tbody tr { display: grid; gap: .3rem; padding: .95rem 1.1rem; }
   .hf-table tbody :is(th, td) { width: auto; padding: 0; }
   .hf-table tbody th { font-size: 1.125rem; }
-  .hf-table td[data-label]::before { content: attr(data-label) ": "; color: #466069; font-size: .875rem; }
+  .hf-table td[data-label]::before { content: attr(data-label) ": "; color: #465c68; font-size: .875rem; }
   .hf-table--pools tbody tr { gap: .75rem; }
   .hf-pool { font-size: 1rem; }
   .hf-pool img { width: 2.5rem; height: 2.5rem; }
-  .hf-pool small { display: inline-block; min-width: 2.2rem; color: #466069; font-size: .875rem; font-weight: 700; }
+  .hf-pool small { display: inline-block; min-width: 2.2rem; color: #465c68; font-size: .875rem; font-weight: 700; }
 }

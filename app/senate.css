@@ -1,12 +1,12 @@
 /* Senate, Option A */
 .campus-main .campus-body:has(> .senate-bands) { padding: 0; }
 .senate-bands {
-  --forest: #064e3b;
-  --sage: #f4f8f6;
-  --ivory: #faf8f2;
-  --ink: #0c1713;
-  --muted: #4e6058;
-  --line: rgb(6 78 59 / 12%);
+  --forest: #013d5a;
+  --sage: #f4f8f7;
+  --ivory: #fefbf5;
+  --ink: #020a12;
+  --muted: #30404c;
+  --line: rgb(1 61 90 / 12%);
   --mono: "JetBrains Mono", monospace;
   --inset: max(1.25rem, calc((100% - 75rem) / 2));
   color: var(--ink);
@@ -28,7 +28,7 @@
 }
 .senate-bands h1 {
   font: 600 calc(var(--font-size-h1) + .25rem)/var(--line-height-tight) var(--display);
-  color: var(--evergreen);
+  color: var(--green);
   letter-spacing: normal;
   margin-bottom: var(--space-4);
 }
@@ -48,12 +48,12 @@
   transition: border-color .18s, box-shadow .18s;
 }
 .senate-card:is(article, a):hover {
-  border-color: rgb(16 185 129 / 55%);
-  box-shadow: 0 8px 24px -10px rgb(6 78 59 / 14%);
+  border-color: rgb(112 140 105 / 55%);
+  box-shadow: 0 8px 24px -10px rgb(1 61 90 / 14%);
 }
 .senate-band.senate-about {
   padding-block: 2rem 3.5rem;
-  background: white radial-gradient(rgb(6 78 59 / 11%) 1px, transparent 1px) 0 0 / 22px 22px;
+  background: white radial-gradient(rgb(1 61 90 / 11%) 1px, transparent 1px) 0 0 / 22px 22px;
 }
 .senate-overview, .senate-sessions { display: grid; gap: 2rem; align-items: start; }
 .senate-overview { align-items: center; }
@@ -81,7 +81,7 @@
   border-block: 1px solid var(--line);
   background: rgb(255 255 255 / 97%);
   backdrop-filter: blur(12px);
-  color: rgb(12 23 19 / 70%);
+  color: rgb(2 10 18 / 70%);
   font: 600 16px/1.5 var(--sans);
 }
 .senate-jump > div { position: relative; display: flex; gap: 2rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; margin-inline: auto; }
@@ -113,7 +113,7 @@
 }
 #leaders, #sessions { background: var(--ivory); }
 #leaders { padding-top: 2rem; text-align: center; }
-#committees { background: rgb(244 248 246 / 60%); }
+#committees { background: rgb(244 248 247 / 60%); }
 .senate-officers, .senate-groups, .senate-list, .senate-nominees, .senate-handbooks, .senate-docs { display: grid; gap: 1rem; }
 .senate-officers {
   max-width: 65rem;
@@ -171,11 +171,11 @@
 .senate-toolbar :is(input, select) { width: 100%; border-radius: 6px; border: 1px solid var(--line); background: white; color: var(--ink); font: inherit; font-size: .75rem; padding: .5rem .75rem; }
 .senate-input input { padding-left: 2.25rem; }
 #senators {
-  --forest: #243b5a;
+  --forest: #013d5a;
   --line: #e2e8f0;
   --muted: #475569;
-  --senator-accent: #1e40af;
-  --senator-tint: #eff6ff;
+  --senator-accent: #013d5a;
+  --senator-tint: #f0f5f3;
 }
 .senator-filters {
   display: flex;
@@ -223,8 +223,8 @@
   background: var(--senator-tint);
   color: var(--senator-accent);
 }
-.senator-trigger[data-active="true"]:hover { background: #dbeafe; }
-.senator-trigger[data-active="true"] svg, .senator-menu svg { color: #2563eb; }
+.senator-trigger[data-active="true"]:hover { background: #dfeae7; }
+.senator-trigger[data-active="true"] svg, .senator-menu svg { color: #56704f; }
 .senator-menu {
   position: absolute;
   top: calc(100% + .5rem);
@@ -262,7 +262,7 @@
 }
 .senate-chips { display: flex; flex-wrap: wrap; gap: .375rem; align-items: center; }
 .senate-chips button { padding: 5px 11px; border-radius: 6px; font: 400 11px/1.5 var(--mono); border: 1px solid var(--line); background: white; color: var(--muted); }
-.senate-chips button:hover { border-color: rgb(6 78 59 / 24%); }
+.senate-chips button:hover { border-color: rgb(1 61 90 / 24%); }
 .senate-chips button[aria-pressed="true"] { background: var(--forest); color: white; border-color: var(--forest); }
 .senate-chips small { margin-left: .25rem; font-size: 10px; color: inherit; background: transparent; padding: 0; border: 0; }
 .senate-groups, .senator-profile {
@@ -322,7 +322,7 @@
 }
 .senate-group button:hover {
   text-decoration: none;
-  border-color: #93c5fd;
+  border-color: #bdd3ce;
   background: var(--senator-tint);
   color: var(--senator-accent);
   box-shadow: 0 2px 4px rgb(37 99 235 / 8%);
@@ -360,7 +360,7 @@
 }
 .senator-profile h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.35; }
 .senator-profile p { margin-top: .25rem; font-size: .8125rem; font-weight: 400; color: #64748b; }
-.senator-profile button:focus-visible { outline-color: #2563eb; }
+.senator-profile button:focus-visible { outline-color: #56704f; }
 .senator-close {
   position: absolute;
   top: 1rem;
@@ -454,12 +454,12 @@
 .senate-nominees p { margin: 0; color: #475569; }
 .senate-nominees a:hover {
   text-decoration: none;
-  border-color: #10b981;
+  border-color: #708c69;
   box-shadow: 0 10px 24px -6px rgb(15 23 42 / 6%);
 }
-.senate-nominees a:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; }
-.senate-nominees a:hover b, .senate-nominees a:hover b span { color: #059669; }
-.senate-nominees a:hover b span { background: #ecfdf5; }
+.senate-nominees a:focus-visible { outline: 2px solid #708c69; outline-offset: 2px; }
+.senate-nominees a:hover b, .senate-nominees a:hover b span { color: #56704f; }
+.senate-nominees a:hover b span { background: #eef4ec; }
 @media (prefers-reduced-motion: no-preference) {
   .senate-nominees a, .senate-nominees b span {
     transition: transform .2s cubic-bezier(.16, 1, .3, 1), border-color .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease;
@@ -482,7 +482,7 @@
 .senate-rules ol { margin: 1rem 0 0 .5rem; border-left: 1px solid var(--line); }
 .senate-rules li { padding: 0 0 1rem 1rem; position: relative; line-height: 1.625; }
 .senate-rules li:last-child { padding-bottom: 0; }
-.senate-rules li::before { content: ""; position: absolute; left: -4px; top: 6px; background: #10b981; border-radius: 50%; width: 8px; height: 8px; }
+.senate-rules li::before { content: ""; position: absolute; left: -4px; top: 6px; background: #708c69; border-radius: 50%; width: 8px; height: 8px; }
 .senate-ledger { padding: 0; overflow: hidden; }
 .senate-ledger .senate-toolbar { margin: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
 .senate-notice a, .senate-meeting a { color: var(--forest); font-weight: 600; text-decoration: underline; }
@@ -505,12 +505,12 @@
 .senate-record li + li { margin-top: .5rem; }
 .senate-ledger .senate-empty button { margin-top: .5rem; text-decoration: underline; }
 #documents {
-  --forest: #243b5a;
+  --forest: #013d5a;
   --sage: #f1f5f9;
   --line: #d8e1ec;
   --ink: #0f172a;
   --muted: #475569;
-  --teal: #2563eb;
+  --teal: #56704f;
   padding-top: 3rem;
   font: 400 16px/var(--line-height-loose) var(--sans);
 }
@@ -529,13 +529,13 @@
   flex-wrap: wrap;
   gap: 1rem;
   padding: 1.5rem;
-  border: 1px solid #bfdbfe;
+  border: 1px solid #bdd3ce;
   border-left: 4px solid var(--forest);
   border-radius: 12px;
-  background: linear-gradient(100deg, #eff6ff, white 55%);
+  background: linear-gradient(100deg, #f0f5f3, white 55%);
   box-shadow: 0 1px 2px rgb(15 23 42 / 5%);
 }
-.senate-featured:hover { border-color: #93c5fd #93c5fd #93c5fd var(--forest); box-shadow: 0 4px 8px rgb(15 23 42 / 5%); }
+.senate-featured:hover { border-color: #bdd3ce #bdd3ce #bdd3ce var(--forest); box-shadow: 0 4px 8px rgb(15 23 42 / 5%); }
 .senate-featured a { display: inline-flex; align-items: center; gap: .5rem; background: var(--forest); color: white; padding: .625rem 1rem; border-radius: 8px; }
 .senate-featured a:hover { background: #334f73; }
 .senate-docs { gap: 14px; }
@@ -559,11 +559,11 @@
 .senate-appendix-code { display: block; color: #64748b; font-size: var(--font-size-sm); text-transform: uppercase; }
 .senate-docs a:hover {
   text-decoration: none;
-  border-color: #93c5fd;
+  border-color: #bdd3ce;
   background: #f8fbff;
   box-shadow: 0 1px 3px rgb(15 23 42 / 5%);
 }
-.senate-archive a:hover { color: #1d4ed8; text-decoration: none; }
+.senate-archive a:hover { color: #013d5a; text-decoration: none; }
 #documents small {
   display: inline-flex;
   align-items: center;
@@ -574,7 +574,7 @@
   background: #f8fafc;
   color: var(--muted);
 }
-#documents a:hover small { background: white; border-color: #bfdbfe; color: #1d4ed8; }
+#documents a:hover small { background: white; border-color: #bdd3ce; color: #013d5a; }
 #documents a img {
   width: .72em;
   height: .72em;

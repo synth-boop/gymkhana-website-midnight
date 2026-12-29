@@ -1,6 +1,6 @@
 [
-  { "id": "science", "title": "Science & Technology", "tone": "#79c8f4", "image": "/content/images/gallery/techkriti-robogames.jpg", "description": "Build robots, write code and find teammates for technical projects.", "href": "/snt" },
-  { "id": "culture", "title": "Media & Culture", "tone": "#ee946d", "image": "/content/images/gallery/antaragni-stage.jpg", "description": "Find a stage for music, dance and theatre or tell campus stories through film and photography.", "href": "/mnc" },
-  { "id": "sports", "title": "Games & Sports", "tone": "#8dd5a4", "image": "/content/images/gallery/sports-pool.webp", "description": "Try a new sport, join practice sessions and represent your hall in competitions.", "href": "/gns" },
-  { "id": "anc", "title": "Academics & Career", "tone": "#eac66f", "image": "/content/images/gallery/campus-library-corner.webp", "description": "Explore peer mentoring, research opportunities and career guidance.", "href": "/anc" }
+  { "id": "science", "title": "Science & Technology", "tone": "#bdd3ce", "image": "/content/images/gallery/techkriti-robogames.jpg", "description": "Build robots, write code and find teammates for technical projects.", "href": "/snt" },
+  { "id": "culture", "title": "Media & Culture", "tone": "#f4a258", "image": "/content/images/gallery/antaragni-stage.jpg", "description": "Find a stage for music, dance and theatre or tell campus stories through film and photography.", "href": "/mnc" },
+  { "id": "sports", "title": "Games & Sports", "tone": "#9db597", "image": "/content/images/gallery/sports-pool.webp", "description": "Try a new sport, join practice sessions and represent your hall in competitions.", "href": "/gns" },
+  { "id": "anc", "title": "Academics & Career", "tone": "#f9d3a3", "image": "/content/images/gallery/campus-library-corner.webp", "description": "Explore peer mentoring, research opportunities and career guidance.", "href": "/anc" }
 ]

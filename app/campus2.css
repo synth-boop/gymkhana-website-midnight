@@ -1,9 +1,9 @@
 /* Inner pages. Sets the tokens that campus-life.css and the other inner-page files use. */
 .campus-page {
-  --c-bg: #fff; --c-surface: var(--sand-tint); --c-soft: var(--sand); --c-text: var(--softblack); --c-muted: var(--slate); --c-line: #d8d4b4;
+  --c-bg: #fff; --c-surface: var(--sand-tint); --c-soft: var(--sand); --c-text: var(--softblack); --c-muted: var(--slate); --c-line: #ead9bc;
   --c-accent: var(--green); --c-accent-ink: #fff; --c-deep: var(--evergreen); --c-deep-ink: #fff; --radius: 8px;
-  --c-shadow: 0 1px 2px #002f2214, 0 14px 28px -14px #002f2240;
-  --c-go: #00563b; --c-go-bg: #dcefe4; --c-info: #1f5f86; --c-info-bg: #e1eef7; --c-gold: #6a4d12; --c-gold-bg: #f1ead0; --c-past: #56605f; --c-past-bg: #ebebe4;
+  --c-shadow: 0 1px 2px #011d2c14, 0 14px 28px -14px #011d2c40;
+  --c-go: #3f5839; --c-go-bg: #e4ece1; --c-info: #013d5a; --c-info-bg: #dfeae7; --c-gold: #75450f; --c-gold-bg: #fde9cf; --c-past: #5a6266; --c-past-bg: #ececea;
   --text: var(--sans);
 }
 
@@ -25,8 +25,8 @@
   .campus-tabs-wrap { position: static; }
 }
 
-.campus-photo-caption { left: 0; bottom: 0; right: auto; max-width: 80%; padding: .7rem 1rem; background: #002f22e6; }
-.campus-photo-caption small { color: #cfc493; }
+.campus-photo-caption { left: 0; bottom: 0; right: auto; max-width: 80%; padding: .7rem 1rem; background: #011d2ce6; }
+.campus-photo-caption small { color: #bdd3ce; }
 .campus-more-grid a, .campus-more-grid a > svg:first-child { border-radius: .4rem; }
 
 .campus-checklist summary, .campus-card-chip { font-family: var(--display); font-weight: 600; font-size: 1.5rem; }
@@ -103,7 +103,7 @@
 /* Navbar logo: the Gymkhana, or the council on its own pages */
 
 /* Avatars: photo or placeholder */
-.avatar { position: relative; display: block; flex: none; overflow: hidden; background: var(--c-soft, #edebd1); color: #466069; }
+.avatar { position: relative; display: block; flex: none; overflow: hidden; background: var(--c-soft, #fcf3e3); color: #465c68; }
 .avatar[data-shape="square"] { inline-size: 100%; aspect-ratio: 1; }
 .avatar[data-shape="portrait"] { inline-size: 100%; max-inline-size: 16rem; aspect-ratio: 6 / 7; border-radius: .25rem; }
 .avatar[data-shape="round"] { inline-size: 4rem; block-size: 4rem; border-radius: 50%; }
@@ -149,7 +149,7 @@ nav.campus-tabs { position: relative; }
 .campus-main section.gslider { padding: 0; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
 .gslider-stage { position: relative; block-size: clamp(19rem, 40vw, 36rem); overflow: hidden; }
 .gslide { position: absolute; inset-block: 0; inset-inline: 0; margin: 0; pointer-events: none; }
-.gslide-frame { position: absolute; left: 50%; top: 50%; inline-size: min(56rem, 78%); aspect-ratio: 16 / 10; padding: 0; border: .4rem solid #fff; border-radius: .35rem; overflow: hidden; background: #002f22; box-shadow: 0 1rem 2.25rem #002f2240; pointer-events: auto; cursor: pointer; transform: translate(-50%, -50%); transition: transform 650ms cubic-bezier(.22, 1, .36, 1), opacity 500ms, filter 500ms; }
+.gslide-frame { position: absolute; left: 50%; top: 50%; inline-size: min(56rem, 78%); aspect-ratio: 16 / 10; padding: 0; border: .4rem solid #fff; border-radius: .35rem; overflow: hidden; background: #011d2c; box-shadow: 0 1rem 2.25rem #011d2c40; pointer-events: auto; cursor: pointer; transform: translate(-50%, -50%); transition: transform 650ms cubic-bezier(.22, 1, .36, 1), opacity 500ms, filter 500ms; }
 .gslide[data-place="0"] { z-index: 3; }
 .gslide[data-place="0"] .gslide-frame { cursor: default; }
 .gslide[data-place="1"], .gslide[data-place="-1"] { z-index: 2; }
@@ -157,7 +157,7 @@ nav.campus-tabs { position: relative; }
 .gslide[data-place="-1"] .gslide-frame { transform: translate(calc(-50% - 25%), -50%) scale(.8); filter: brightness(.7); }
 .gslide[data-place="hidden"] { z-index: 1; }
 .gslide[data-place="hidden"] .gslide-frame { transform: translate(-50%, -50%) scale(.7); opacity: 0; pointer-events: none; }
-.gslider-arrow { position: absolute; top: 50%; z-index: 4; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; border: 0; border-radius: 50%; background: #fff; color: #303434; box-shadow: 0 .4rem 1rem #002f2240; cursor: pointer; transition: transform 230ms cubic-bezier(.22, 1, .36, 1), background-color 230ms; }
+.gslider-arrow { position: absolute; top: 50%; z-index: 4; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; border: 0; border-radius: 50%; background: #fff; color: #22303a; box-shadow: 0 .4rem 1rem #011d2c40; cursor: pointer; transition: transform 230ms cubic-bezier(.22, 1, .36, 1), background-color 230ms; }
 .gslider-arrow[data-dir="prev"] { left: clamp(.5rem, 1.5%, 1.5rem); }
 .gslider-arrow[data-dir="next"] { right: clamp(.5rem, 1.5%, 1.5rem); }
 .gslider-arrow:hover { transform: scale(1.08); background: #fff; }
@@ -207,7 +207,7 @@ nav.campus-tabs { position: relative; }
 .bodies-cells .group-logo { margin-bottom: .25rem; align-self: flex-start; }
 
 /* Festival logos (22 Dec 2026) */
-.campus-fest-logo { position: absolute; z-index: 2; inset-block-start: 1rem; inset-inline-start: 1rem; display: grid; place-items: center; inline-size: 5.5rem; block-size: 5.5rem; padding: .7rem; border: 1px solid #ffffff59; border-radius: var(--radius, 6px); box-shadow: 0 .4rem 1rem #002f224d; }
+.campus-fest-logo { position: absolute; z-index: 2; inset-block-start: 1rem; inset-inline-start: 1rem; display: grid; place-items: center; inline-size: 5.5rem; block-size: 5.5rem; padding: .7rem; border: 1px solid #ffffff59; border-radius: var(--radius, 6px); box-shadow: 0 .4rem 1rem #011d2c4d; }
 .campus-fest-logo img { inline-size: 100%; block-size: 100%; object-fit: contain; }
 .campus-feature .campus-card-image { min-height: 440px; }
 .campus-feature .campus-fest-logo { inline-size: 6.5rem; block-size: 6.5rem; inset: 1.25rem auto auto 1.25rem; }
@@ -239,7 +239,7 @@ nav.campus-tabs { position: relative; }
 .campus-toolbar input, .campus-toolbar select { block-size: 3.25rem; border: 0; border-bottom: 2px solid var(--c-text); border-radius: 0; background: transparent; }
 .campus-toolbar input { padding: 0 0 0 2rem; }
 .campus-input svg { inset-inline-start: 0; color: var(--c-text); }
-.campus-toolbar select { padding: 0 1.75rem 0 0; appearance: none; cursor: pointer; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23466069' stroke-width='2'%3E%3Cpath d='M1 1.5l6 6 6-6'/%3E%3C/svg%3E") no-repeat right .25rem center; }
+.campus-toolbar select { padding: 0 1.75rem 0 0; appearance: none; cursor: pointer; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23465c68' stroke-width='2'%3E%3Cpath d='M1 1.5l6 6 6-6'/%3E%3C/svg%3E") no-repeat right .25rem center; }
 .campus-toolbar input:hover, .campus-toolbar select:hover { border-bottom-color: var(--c-accent); }
 .campus-toolbar input:focus, .campus-toolbar select:focus { border-bottom-color: var(--c-accent); box-shadow: 0 2px 0 var(--c-accent); }
 .campus-toolbar input::placeholder { opacity: .5; }
@@ -273,8 +273,8 @@ nav.campus-tabs { position: relative; }
 /* Section titles carry the hatch mark, as on the home page */
 .campus-section-title { position: relative; padding-top: 1rem; }
 .campus-section-title::before { content: ""; position: absolute; top: 0; left: 0; width: 3.5rem; height: .5rem; color: var(--hatch-ink, var(--green)); background: var(--hatch); }
-.campus-main :is(.campus-section-title h2, .campus-feature-band h2) { color: var(--evergreen); }
-.campus-main :is(h2, h3) { color: var(--evergreen); }
+.campus-main :is(.campus-section-title h2, .campus-feature-band h2) { color: var(--green); }
+.campus-main :is(h2, h3) { color: var(--green); }
 .campus-section-title p { max-width: 65ch; }
 :is(.campus-cta-band, .campus-support) { --hatch-ink: var(--apple); }
 .campus-main :is(.campus-cta-band, .campus-support, .svc-alert, .bodies-group-head) h2 { color: #fff; }
@@ -321,7 +321,7 @@ nav.campus-tabs { position: relative; }
 .hall-president > span { color: var(--c-muted); }
 .hall-president > div { display: flex; flex-wrap: wrap; gap: .25rem 1rem; overflow-wrap: anywhere; }
 .hall-committee { margin: .75rem 0 1.5rem; }
-.hall-committee summary { cursor: pointer; padding: .8rem 0; font-weight: 700; color: var(--evergreen); }
+.hall-committee summary { cursor: pointer; padding: .8rem 0; font-weight: 700; color: var(--green); }
 .hall-committee summary span { color: var(--c-muted); font-weight: 400; }
 .hall-people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; margin-top: .5rem; }
 .hall-person { display: block; padding: 1rem 0; }

@@ -26,7 +26,7 @@ li[data-tilting] > .ih-tilt { transition-duration: 120ms; }
 .ih-face {
   grid-area: 1 / 1; position: relative; pointer-events: auto; display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; box-sizing: border-box; min-inline-size: 0; min-block-size: 29rem; padding: 2.25rem; border: 0; border-radius: 10px;
   border-top: 7px solid var(--pool); background: var(--evergreen); color: #fff; text-align: start; backface-visibility: hidden; -webkit-backface-visibility: hidden;
-  box-shadow: 0 2px 4px #0003, 0 28px 44px -22px #002f2280;
+  box-shadow: 0 2px 4px #0003, 0 28px 44px -22px #011d2c80;
 }
 /* The light that follows the pointer across the card */
 .ih-face::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 260ms;
@@ -51,7 +51,7 @@ li[data-tilting] .ih-face::before { opacity: .22; }
 .ih-back a { margin-top: auto; text-decoration: underline; text-underline-offset: .25em; }
 .ih-face svg { inline-size: 1.1em; block-size: 1.1em; flex: none; }
 .ih-back button { cursor: pointer; padding: .55em 1.1em; border: 2px solid currentColor; border-radius: .5em; background: transparent; color: inherit; }
-.ih-face:focus-visible, .ih-back :focus-visible { outline: 3px solid var(--c-accent, #006747); outline-offset: 3px; }
+.ih-face:focus-visible, .ih-back :focus-visible { outline: 3px solid var(--c-accent, #013d5a); outline-offset: 3px; }
 .ih-back :focus-visible { outline-color: #fff; }
 @media (max-width: 1000px) {
   .ih-events { grid-template-columns: minmax(0, 26rem); justify-content: center; }

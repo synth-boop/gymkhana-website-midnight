@@ -24,7 +24,7 @@
 .gr-contacts { align-self: stretch; margin: 1.25rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-accent-teal); }
 .gr-contacts li { display: grid; justify-items: start; gap: .1rem; padding: .9rem 0; border-bottom: 1px solid var(--color-accent-teal); }
 .gr-contact__name { font-weight: 600; }
-.gr .gr-contact__phone, .gr .gr-contact__phone:visited { color: var(--color-secondary-evergreen); font: 700 1.75rem/1.25 var(--font-family-secondary); text-decoration: none; }
+.gr .gr-contact__phone, .gr .gr-contact__phone:visited { color: var(--color-primary-usfgreen); font: 700 1.75rem/1.25 var(--font-family-secondary); text-decoration: none; }
 .gr .gr-contact__phone:hover { text-decoration: underline 2px var(--color-accent-teal); }
 .gr .gr-contact__email { padding-block: .1rem; font-weight: 400; overflow-wrap: anywhere; }
 .gr .gr-onward { margin: auto 0 0 -.6rem; padding: .5rem 0 0; }
@@ -34,7 +34,7 @@
 
 /* Everyday matters: the home page's initiative cards, where the whole card is the link */
 .gr-cards { display: grid; gap: 1.5rem; margin: var(--space-5) 0 0; padding: 0; list-style: none; }
-.gr-cards .initiatives__content p { margin: 0 0 auto; color: #c6ded3; line-height: 1.65; }
+.gr-cards .initiatives__content p { margin: 0 0 auto; color: #c4ded8; line-height: 1.65; }
 .gr .gr-cards a, .gr .gr-cards a:visited { align-self: flex-start; margin-top: .75rem; color: #fff; font-weight: 600; text-decoration: underline 2px var(--color-accent-apple); text-underline-offset: .3rem; }
 .gr-cards a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
 .gr-cards a:focus-visible { outline: 0; }
@@ -44,7 +44,7 @@
 .gr .section__description p + p { margin-top: 1rem; }
 .gr-write .sa-subheading { margin-block: .5rem .5rem; }
 .gr-write p { margin: 0; font-size: 1.125rem; overflow-wrap: anywhere; }
-.gr .gr-write .button, .gr .gr-write .button:visited { margin-top: 1.5rem; border-color: var(--color-primary-gold); background: var(--color-primary-gold); color: var(--color-secondary-evergreen); }
+.gr .gr-write .button, .gr .gr-write .button:visited { margin-top: 1.5rem; border-color: var(--color-accent-apple); background: var(--color-accent-apple); color: var(--color-primary-usfgreen); }
 .gr .gr-write .button:hover { border-color: #fff; background: #fff; }
 
 @media (min-width: 560px) {

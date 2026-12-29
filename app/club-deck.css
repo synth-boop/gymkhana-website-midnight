@@ -4,7 +4,7 @@
   --card: var(--evergreen); --card-ink: #fff;
   --accent: var(--c-accent); --ink: var(--c-text); --muted: var(--c-muted); --line: var(--c-line);
   --surface: var(--c-surface); --raised: var(--c-surface);
-  --card-shadow: 0 1px 0 #ffffff1f inset, 0 2px 4px #0003, 0 28px 44px -22px #002f2280;
+  --card-shadow: 0 1px 0 #ffffff1f inset, 0 2px 4px #0003, 0 28px 44px -22px #011d2c80;
   --r-card: 10px; --r-control: .4rem;
   --t-xs: .95rem; --t-sm: 1rem; --t-md: 1.05rem;
   --ease: cubic-bezier(.2, .7, .2, 1); --fast: 140ms; --base: 260ms; --slow: 520ms;
