@@ -62,49 +62,106 @@
   "administration": {
     "facultyAdvisors": [
       {
-        "name": "Dr. Ushasi Roy",
-        "role": "Media and Cultural Council",
-        "email": "ushasiroy@iitk.ac.in"
+        "id": "raghvendra-kumar-chaudhary",
+        "name": "Prof. Raghvendra Kumar Chaudhary",
+        "role": "Academics and Career Council",
+        "email": "raghvendra@iitk.ac.in"
       },
       {
-        "name": "Dr. Manjesh Kumar Singh",
-        "role": "Media and Cultural Council",
-        "email": "manjesh@iitk.ac.in"
-      },
-      {
-        "name": "Dr. Thiruvancheril G. Gopakumar",
+        "id": "venkata-suresh-mothika",
+        "name": "Prof. Suresh Mothika",
         "role": "Games and Sports Council",
-        "email": "gopan@iitk.ac.in"
+        "email": "smothika@iitk.ac.in"
       },
       {
-        "name": "Dr. Ark Verma",
-        "role": "Academic and Career Council",
-        "email": "arkverma@iitk.ac.in"
+        "id": "esha-chatterjee",
+        "name": "Prof. Esha Chatterjee",
+        "role": "Media and Cultural Council",
+        "email": "eshachat@iitk.ac.in"
       },
       {
-        "name": "Dr. Shubham Sahay",
-        "role": "Science and Technology Council",
-        "email": "ssahay@iitk.ac.in"
+        "id": "abhilash-patel",
+        "name": "Prof. Abhilash Patel",
+        "role": "Science and Technology Council, Team ERA",
+        "email": "apatel@iitk.ac.in"
       },
       {
-        "name": "Dr. Himanshu Yadav",
-        "role": "Public Policy and Opinion Cell",
-        "email": "himanshu@iitk.ac.in"
+        "id": "dosa-dean",
+        "name": "Prof. Pratik Sen",
+        "role": "Students’ Senate, President’s Office, Election Commission, Vox Populi",
+        "email": "dosa@iitk.ac.in"
       },
       {
-        "name": "Dr. Ankush Sharma",
+        "id": "ketan-rajawat",
+        "name": "Prof. Ketan Rajawat",
+        "role": "Aerial Robotics",
+        "email": "ketan@iitk.ac.in"
+      },
+      {
+        "id": "dipak-kumar-giri",
+        "name": "Prof. Dipak Kumar Giri",
+        "role": "Autonomous Underwater Vehicle (AUV)",
+        "email": "dkgiri@iitk.ac.in"
+      },
+      {
+        "id": "bishakh-bhattacharya",
+        "name": "Prof. Bishakh Bhattacharya",
+        "role": "Team Humanoid",
+        "email": "bishakh@iitk.ac.in"
+      },
+      {
+        "id": "amarendra-edpuganti",
+        "name": "Prof. Amarendra Edpuganti",
+        "role": "IITK Motorsports, Community Welfare Cell",
+        "email": "amarendrae@iitk.ac.in"
+      },
+      {
+        "id": "rachana-agrawal",
+        "name": "Prof. Rachana Agrawal",
+        "role": "Rocketry and Space Exploration Team",
+        "email": "rachana@iitk.ac.in"
+      },
+      {
+        "id": "ankush-sharma",
+        "name": "Prof. Ankush Sharma",
         "role": "Entrepreneurship Cell",
         "email": "ansharma@iitk.ac.in"
       },
       {
-        "name": "Dr. Amey Karkare",
+        "id": "mousami-prasad",
+        "name": "Prof. Mousami Prasad",
+        "role": "Public Policy and Opinion Cell",
+        "email": "mousami@iitk.ac.in"
+      },
+      {
+        "id": "amey-karkare",
+        "name": "Prof. Amey Karkare",
         "role": "Outreach Cell",
         "email": "karkare@iitk.ac.in"
       },
       {
-        "name": "Dr. Rajesh Ranjan",
-        "role": "Community Welfare Cell",
-        "email": "rajeshr@iitk.ac.in"
+        "id": "nagaditya-poluri",
+        "name": "Prof. Nagaditya Poluri",
+        "role": "BIS Student Chapter",
+        "email": "npoluri@iitk.ac.in"
+      },
+      {
+        "id": "prakash-chandra-mondal",
+        "name": "Prof. Prakash Chandra Mondal",
+        "role": "Festival Chairperson, Antaragni",
+        "email": "pcmondal@iitk.ac.in"
+      },
+      {
+        "id": "amar-kumar-behera",
+        "name": "Prof. Amar Behera",
+        "role": "Festival Chairperson, Udghosh",
+        "email": "amarkb@iitk.ac.in"
+      },
+      {
+        "id": "nitin-kaistha",
+        "name": "Prof. Nitin Kaistha",
+        "role": "Festival Chairperson, Techkriti",
+        "email": "nkaistha@iitk.ac.in"
       }
     ],
     "source": "https://www.iitk.ac.in/dosa/",

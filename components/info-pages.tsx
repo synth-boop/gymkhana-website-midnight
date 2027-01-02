@@ -124,7 +124,7 @@ export function ConstitutionPage() {
 export function AdministrationPage() {
   const a = gov.administration;
   return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Student affairs contacts" }]}>
-    <CampusSectionTitle eyebrow="" title="Faculty advisors" description="Faculty advisors for the Gymkhana’s councils and cells." />
+    <CampusSectionTitle eyebrow="" title="Faculty advisors & festival chairpersons" description="Faculty advisors for the Gymkhana’s councils and cells." />
     <PersonGrid people={a.facultyAdvisors} />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Student affairs office" /><PersonGrid people={a.people} /></div>
     
